@@ -1,0 +1,6 @@
+gradio
+langchain
+langchain-community
+faiss-cpu
+pypdf
+dill
